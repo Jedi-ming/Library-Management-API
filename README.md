@@ -5,7 +5,7 @@ A RESTful Library Management API built with Java Spring Boot and MongoDB, featur
 ## Tech Stack
 
 - Java 25
-- Spring Boot 4.1.1
+- Spring Boot 4.2.1
 - MongoDB
 - Maven
 
